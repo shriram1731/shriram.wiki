@@ -42,9 +42,24 @@ Robots can be autonomous or semi-autonomous and range from humanoids such as hon
 
 
 
+## COST ESTIMATION
 
 
 
+
+
+
+
+
+## REFERENCES 
+
+1. https://www.instructables.com/id/robotic-piano-player/
+2. https://www.altpress.com/news/shimon-robot-music-band/
+3. https://www.instructtables.com/id/guitarbot/
+4. https://guyoffman.com/shimon-robotic-musican/
+6. https://www.amazon.in/dp/B07MNLJ95P/ref=c
+
+arduino puppy- http://bit.ly/2cd1iZN
 
 
 
