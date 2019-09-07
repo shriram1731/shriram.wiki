@@ -43,10 +43,11 @@ under the fossil and fossilized footprints of a 300 million year old animal, sci
 ##  COMPONENTS AND SUB COMPONENTS 
   ![](https://raw.githubusercontent.com/shriram1731/shriram/master/p1.jpg)
 ![](https://raw.githubusercontent.com/shriram1731/shriram/master/p2.jpg)
+![](https://raw.githubusercontent.com/shriram1731/shriram/master/p3.jpg)
 ## INFORMATION COLLECTED BY VARIOUS SOURCES
-
-
-
+| sl.no| components or parts used| mechanism or principle identified| links|
+| ----| ----| ----| ----|      
+| 1.| The Arduino Board| The Arduino Board will be the brain of the robot, as it will running the soft that will control all the other parts| #blog.miguelgrinberg.com|
 
 
 ## COST ESTIMATION
