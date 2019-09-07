@@ -6,7 +6,7 @@
 ## what is robot?
  A robot is a machine especially one programmable by a computer capable of carrying out a complex series of actions automatically. Robots can be guided by an external control device or the control maybe embedded within.Robots maybe constructed on the lines of human form , but most robots are machines designed to perform a task with no regard to their aesthetics.
 
-
+![](https://raw.githubusercontent.com/shriram1731/shriram/master/70e17a9b-3a72-49f8-936d-e529776cf940.jpg)
 
 
 Robots can be autonomous or semi-autonomous and range from humanoids such as honda's advanced step in innovative mobility and TOSY'S ping pong playing robot(topio) to industrial robots, medical operating robots , patient assist robots,dog therapy robots, collectively programmed swarm robots,uav drones such as robotics and the autonomous cars as some of the main drivers.
