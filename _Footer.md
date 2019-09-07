@@ -1,6 +1,8 @@
 # GATHERING PERTINENT INFORMATION
   ### NEED STATEMENT: WALKING BOT - A school is interested to showcase in its bio lab about how different animals, and insect walk.They desire that there must be at least 6-8 different walking bots so that the children can learn about diversity in the way the bones are arranged for walking additionally,the children must also be able to interact with the bots and control their movements.Due to space constraints in the lab,the bots must be as small as possible
 
+
+
 ## what is robot?
  A robot is a machine especially one programmable by a computer capable of carrying out a complex series of actions automatically. Robots can be guided by an external control device or the control maybe embedded within.Robots maybe constructed on the lines of human form , but most robots are machines designed to perform a task with no regard to their aesthetics.
 
