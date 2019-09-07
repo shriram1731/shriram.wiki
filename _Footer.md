@@ -44,14 +44,26 @@ under the fossil and fossilized footprints of a 300 million year old animal, sci
   ![](https://raw.githubusercontent.com/shriram1731/shriram/master/p1.jpg)
 ![](https://raw.githubusercontent.com/shriram1731/shriram/master/p2.jpg)
 ![](https://raw.githubusercontent.com/shriram1731/shriram/master/p3.jpg)
-## INFORMATION COLLECTED BY VARIOUS SOURCES
+## INFORMATION COLLECTED of some parts
 | sl.no| components or parts used| mechanism or principle identified| links|
-| ----| ----| ----| ----|      
+| ----| ----| ----| ----|     
 | 1.| The Arduino Board| The Arduino Board will be the brain of the robot, as it will running the soft that will control all the other parts| #blog.miguelgrinberg.com|
-
+|2.| magician chassis| it includes two motors and a battery box that plugs directly into the arduino board|
+|3.| the distance sensor| it is used in sending an ultrasonic signal forward and then wait to receive a bounced signal|
+|4.| USB cable| the USB connection is used to upload software and also can be used as a power source when testing|
+|5.| the prototyping cable| this is helphul to to easily connect all components together|
+|6.| the motor driver| it is IC chip used to control motors|
+|7.| the bluetooth slave| it is used as interface to control robot and master device|
+ 
 
 ## COST ESTIMATION
-
+| SI.no| parts| cost|
+| --| --| --|
+|1.| arduino & USB| 920|
+|2.| stepper motor| 235|
+|3.| servo motor| 190|
+|4.| motor driver| 220|
+|5.| other components| 400|
 
 
 
