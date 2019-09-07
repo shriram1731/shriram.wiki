@@ -41,7 +41,7 @@ under the fossil and fossilized footprints of a 300 million year old animal, sci
 
 
 ##  COMPONENTS AND SUB COMPONENTS 
-  ![](https://raw.githubusercontent.com/shriram1731/shriram/master/comp1.jpg)
+  
 
 ## INFORMATION COLLECTED BY VARIOUS SOURCES
 
