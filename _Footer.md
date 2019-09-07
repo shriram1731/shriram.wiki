@@ -35,7 +35,7 @@ Robots can be autonomous or semi-autonomous and range from humanoids such as hon
        cockroaches, it turns out scurry along using multiple gaits and scientists have analysed how they move from one gait to another in the hopes of inspiring new design for incomotive robots
 ![](https://raw.githubusercontent.com/shriram1731/shriram/master/cock.jpg)
 
-
+![](https://raw.githubusercontent.com/shriram1731/shriram/master/atgi.jpg)
 
 
 
