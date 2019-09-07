@@ -23,6 +23,8 @@ Robots can be autonomous or semi-autonomous and range from humanoids such as hon
 
 
 
+![](https://raw.githubusercontent.com/shriram1731/shriram/master/existing%20soln.jpg)
+
 
 
 
