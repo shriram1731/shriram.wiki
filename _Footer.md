@@ -20,7 +20,7 @@ Robots can be autonomous or semi-autonomous and range from humanoids such as hon
 
 
 ## EXISTING SOLUTIONS TO THE ROBOT 
-
+under the fossil and fossilized footprints of a 300 million year old animal, scientists from epfl and humboldt-universtat zu berlin have identified the most likely galts of extinct animals and designed a robot that can recreate an extract animal's walk.this study can help researchers better understand how vertebrate locomotion evolved over time
 
 
 ![](https://raw.githubusercontent.com/shriram1731/shriram/master/existing%20soln.jpg)
