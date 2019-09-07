@@ -37,7 +37,7 @@ Robots can be autonomous or semi-autonomous and range from humanoids such as hon
 
 ![](https://raw.githubusercontent.com/shriram1731/shriram/master/atgi.jpg)
 
-
+![](https://raw.githubusercontent.com/shriram1731/shriram/master/atgi2.jpg)
 
 
 ##  COMPONENTS AND SUB COMPONENTS 
